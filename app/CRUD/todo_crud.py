@@ -110,18 +110,10 @@ async def get_todos(user: dict,
     return PaginatedTodoResponse(
         page=page,
         limit=limit,
-        total=total,
+        total_records=total,
         total_pages=total_pages,
         data=todos
-    )
-
-    
-    # result = await db.execute(
-    #     select(Todo)
-    #     .where(Todo.owner_id == user.get("user_id"))
-    #     .order_by(Todo.id)
-    # )
-    # todos = result.scalars().all()   
+    ) 
     return todos
 
 async def update_todo(

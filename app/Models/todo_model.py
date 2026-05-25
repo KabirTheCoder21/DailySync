@@ -28,7 +28,7 @@ class TodoOut(BaseModel):
 class PaginatedTodoResponse(BaseModel):
     page: int
     limit: int
-    total: int
+    total_records: int
     total_pages: int
     data: List[TodoOut]
 
