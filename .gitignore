@@ -1,0 +1,31 @@
+# Virtual environment
+venv/
+.env/
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDEs & editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mypy
+.mypy_cache/
+
+# Uvicorn / FastAPI
+*.pid
